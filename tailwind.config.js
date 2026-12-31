@@ -38,7 +38,7 @@ module.exports = {
       },
       fontFamily: {
         display: ['"Jersey 15"', "system-ui", "sans-serif"],
-        sans: ['"Plus Jakarta Sans"', "system-ui", "sans-serif"],
+        sans: ['"IBM Plex Sans"', "system-ui", "sans-serif"],
         pixel: ['"Silkscreen"', "monospace"],
       },
     },
