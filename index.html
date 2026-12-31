@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>8BIT Coffee — Kaviareň, študovňa a PC zóna v Žiline</title>
   <meta name="description" content="8BIT Coffee v Žiline spája výberovú kávu, domáce zákusky, pokojnú študovňu a hernú PC zónu s 10 počítačmi za 4 € na hodinu.">
-  <meta name="theme-color" content="#0F2920">
+  <meta name="theme-color" content="#10151E">
   <link rel="icon" type="image/png" href="static/logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=VT323&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Jersey+15&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -19,34 +19,40 @@
             canvas: "#F5EFE4",
             sand: "#ECE3D2",
             paper: "#FBF8F3",
-            pine: {
-              DEFAULT: "#0F2920",
-              raised: "#163A2E",
+            arcade: {
+              DEFAULT: "#10151E",
+              raised: "#192230",
             },
-            emeraldBrand: {
-              DEFAULT: "#1A5F43",
-              hover: "#144A34",
+            rgbRed: {
+              DEFAULT: "#FF4D5A",
+              dark: "#C41E30",
+              hover: "#A91727",
             },
-            amberBrand: {
-              DEFAULT: "#C98A3A",
-              hover: "#B5782C",
-              text: "#8C5A18",
+            rgbGreen: {
+              DEFAULT: "#2AD682",
+              dark: "#146B41",
+              hover: "#0F5533",
+            },
+            rgbBlue: {
+              DEFAULT: "#5BA0FF",
+              dark: "#1B55B8",
+              hover: "#144396",
             },
             ink: {
-              DEFAULT: "#1A1714",
-              muted: "#52493F",
+              DEFAULT: "#16181D",
+              muted: "#4E525B",
               light: "#F5EFE4",
-              lightMuted: "#C7D6CE",
+              lightMuted: "#C9D1DC",
             },
             hairline: {
               DEFAULT: "#D8CEBE",
-              dark: "rgba(245, 239, 228, 0.16)",
+              dark: "rgba(245, 239, 228, 0.2)",
             },
           },
           fontFamily: {
-            display: ['"Space Grotesk"', "system-ui", "sans-serif"],
+            display: ['"Jersey 15"', "system-ui", "sans-serif"],
             sans: ['"Plus Jakarta Sans"', "system-ui", "sans-serif"],
-            pixel: ['"VT323"', "monospace"],
+            pixel: ['"Silkscreen"', "monospace"],
           },
         },
       },
@@ -54,39 +60,44 @@
   </script>
   <link rel="stylesheet" href="index.css">
 </head>
-<body class="bg-canvas text-ink antialiased selection:bg-emeraldBrand selection:text-paper">
+<body class="overflow-x-clip bg-canvas text-ink antialiased selection:bg-rgbBlue-dark selection:text-paper">
   <!-- Skip link for keyboard navigation -->
-  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-full focus:bg-pine focus:px-5 focus:py-2.5 focus:text-sm focus:font-semibold focus:text-ink-light">
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:border-2 focus:border-ink focus:bg-arcade focus:px-5 focus:py-2.5 focus:text-sm focus:font-semibold focus:text-ink-light">
     Preskočiť na obsah
   </a>
 
   <!-- School Project Notice -->
-  <div role="note" class="on-dark border-b border-hairline-dark bg-pine px-5 py-2.5 text-center text-xs text-ink-light sm:text-sm">
-    <span class="font-semibold text-amberBrand">Školský projekt:</span>
+  <div role="note" class="on-dark border-b-2 border-ink bg-arcade px-5 py-2.5 text-center text-xs text-ink-light sm:text-sm">
+    <span class="mr-2 inline-flex items-center gap-1 align-middle" aria-hidden="true">
+      <span class="pixel-led pixel-led-r"></span>
+      <span class="pixel-led pixel-led-g"></span>
+      <span class="pixel-led pixel-led-b"></span>
+    </span>
+    <span class="font-pixel text-[0.72rem] text-rgbRed">Školský projekt:</span>
     Tento web je fiktívna ukážka kaviarne 8BIT Coffee — ceny, kontakty a rezervácie sú len demonštračné.
   </div>
 
   <!-- Sticky Header -->
-  <header class="sticky top-0 z-40 border-b border-hairline bg-canvas/95 backdrop-blur-sm">
-    <div class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 sm:px-8 lg:px-10">
-      <a href="#" class="flex items-center gap-3 rounded-lg py-1 pr-2 transition-opacity hover:opacity-85">
-        <img src="static/logo.png" alt="Logo 8BIT Coffee" width="36" height="36" class="pixel-art h-9 w-9 shrink-0">
-        <span class="font-display text-2xl font-medium tracking-[-0.03em] text-ink">
-          <span class="font-pixel text-[2rem] font-normal leading-none tracking-[0.02em]">8BIT</span>
-          <span class="text-emeraldBrand">Coffee</span>
+  <header class="sticky top-0 z-40 border-b-2 border-ink bg-canvas/95 backdrop-blur-sm">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-5 py-3.5 sm:px-8 lg:px-10">
+      <a href="#" class="flex items-center gap-3 py-1 pr-2 transition-opacity hover:opacity-85">
+        <img src="static/logo.png" alt="Logo 8BIT Coffee" width="40" height="40" class="pixel-art h-10 w-10 shrink-0">
+        <span class="flex items-baseline gap-1.5 font-display text-[2.2rem] font-normal leading-none tracking-[0.03em]">
+          <span><span class="text-rgbRed-dark">8B</span><span class="text-rgbGreen-dark">I</span><span class="text-rgbBlue-dark">T</span></span>
+          <span class="text-ink">Coffee</span>
         </span>
       </a>
 
       <!-- Desktop Navigation -->
-      <nav aria-label="Hlavná navigácia" class="hidden items-center gap-8 md:flex">
-        <a href="#Priestor" class="rounded-md text-sm font-medium text-ink-muted transition-colors hover:text-ink">Priestor</a>
-        <a href="#PC-Zona" class="rounded-md text-sm font-medium text-ink-muted transition-colors hover:text-ink">PC zóna</a>
-        <a href="#Ponuka" class="rounded-md text-sm font-medium text-ink-muted transition-colors hover:text-ink">Ponuka</a>
-        <a href="#Kontakt" class="rounded-md text-sm font-medium text-ink-muted transition-colors hover:text-ink">Kontakt</a>
+      <nav aria-label="Hlavná navigácia" class="hidden items-center gap-7 md:flex">
+        <a href="#Priestor" class="pixel-nav-link font-pixel text-xs tracking-[0.02em] text-ink-muted transition-colors hover:text-ink">Priestor</a>
+        <a href="#PC-Zona" class="pixel-nav-link font-pixel text-xs tracking-[0.02em] text-ink-muted transition-colors hover:text-ink">PC zóna</a>
+        <a href="#Ponuka" class="pixel-nav-link font-pixel text-xs tracking-[0.02em] text-ink-muted transition-colors hover:text-ink">Ponuka</a>
+        <a href="#Kontakt" class="pixel-nav-link font-pixel text-xs tracking-[0.02em] text-ink-muted transition-colors hover:text-ink">Kontakt</a>
         <button
           type="button"
           data-open-reservation
-          class="inline-flex min-h-[44px] items-center justify-center rounded-full bg-emeraldBrand px-5 py-2.5 text-sm font-semibold text-paper transition-colors hover:bg-emeraldBrand-hover active:scale-[0.98]"
+          class="pixel-btn pixel-btn-green inline-flex min-h-[44px] items-center justify-center px-5 py-2 text-xs font-normal sm:text-[0.8125rem]"
         >
           Rezervovať PC
         </button>
@@ -99,29 +110,40 @@
         aria-expanded="false"
         aria-controls="mobile-nav"
         aria-label="Otvoriť menu"
-        class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-hairline text-ink transition-colors hover:bg-sand md:hidden"
+        class="inline-flex h-11 w-11 items-center justify-center border-2 border-ink bg-paper text-ink shadow-[2px_2px_0_#16181d] transition-colors hover:bg-sand md:hidden"
       >
-        <svg id="menu-icon-open" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
-          <path d="M4 7h16M4 12h16M4 17h16"/>
+        <svg id="menu-icon-open" class="h-5 w-5" viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true">
+          <rect x="2" y="3" width="12" height="2"/>
+          <rect x="2" y="7" width="12" height="2"/>
+          <rect x="2" y="11" width="12" height="2"/>
         </svg>
-        <svg id="menu-icon-close" class="hidden h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
-          <path d="M6 6l12 12M18 6L6 18"/>
+        <svg id="menu-icon-close" class="hidden h-5 w-5" viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true">
+          <rect x="3" y="3" width="2" height="2"/>
+          <rect x="5" y="5" width="2" height="2"/>
+          <rect x="7" y="7" width="2" height="2"/>
+          <rect x="9" y="9" width="2" height="2"/>
+          <rect x="11" y="11" width="2" height="2"/>
+          <rect x="11" y="3" width="2" height="2"/>
+          <rect x="9" y="5" width="2" height="2"/>
+          <rect x="5" y="9" width="2" height="2"/>
+          <rect x="3" y="11" width="2" height="2"/>
         </svg>
       </button>
     </div>
+    <div class="pixel-rgb-bar-thin" aria-hidden="true"></div>
 
     <!-- Mobile Navigation Panel -->
-    <nav id="mobile-nav" aria-label="Mobilná navigácia" class="hidden border-t border-hairline bg-canvas px-5 pb-6 pt-3 md:hidden">
+    <nav id="mobile-nav" aria-label="Mobilná navigácia" class="hidden border-t-2 border-ink bg-canvas px-5 pb-6 pt-3 md:hidden">
       <ul class="flex flex-col gap-1">
-        <li><a href="#Priestor" class="mobile-nav-link block rounded-xl px-3 py-3 text-base font-medium text-ink transition-colors hover:bg-sand">Priestor</a></li>
-        <li><a href="#PC-Zona" class="mobile-nav-link block rounded-xl px-3 py-3 text-base font-medium text-ink transition-colors hover:bg-sand">PC zóna</a></li>
-        <li><a href="#Ponuka" class="mobile-nav-link block rounded-xl px-3 py-3 text-base font-medium text-ink transition-colors hover:bg-sand">Ponuka</a></li>
-        <li><a href="#Kontakt" class="mobile-nav-link block rounded-xl px-3 py-3 text-base font-medium text-ink transition-colors hover:bg-sand">Kontakt</a></li>
+        <li><a href="#Priestor" class="mobile-nav-link block border-b border-hairline px-3 py-3 font-pixel text-sm text-ink transition-colors hover:bg-sand">Priestor</a></li>
+        <li><a href="#PC-Zona" class="mobile-nav-link block border-b border-hairline px-3 py-3 font-pixel text-sm text-ink transition-colors hover:bg-sand">PC zóna</a></li>
+        <li><a href="#Ponuka" class="mobile-nav-link block border-b border-hairline px-3 py-3 font-pixel text-sm text-ink transition-colors hover:bg-sand">Ponuka</a></li>
+        <li><a href="#Kontakt" class="mobile-nav-link block px-3 py-3 font-pixel text-sm text-ink transition-colors hover:bg-sand">Kontakt</a></li>
       </ul>
       <button
         type="button"
         data-open-reservation
-        class="mt-4 inline-flex min-h-[48px] w-full items-center justify-center rounded-full bg-emeraldBrand px-6 py-3 text-base font-semibold text-paper transition-colors hover:bg-emeraldBrand-hover"
+        class="pixel-btn pixel-btn-green mt-4 inline-flex min-h-[48px] w-full items-center justify-center px-6 py-3 text-xs font-normal"
       >
         Rezervovať PC
       </button>
@@ -130,134 +152,190 @@
 
   <main id="main-content">
     <!-- Hero Section -->
-    <section class="on-dark relative isolate flex min-h-[calc(100svh-108px)] items-end overflow-hidden bg-pine text-ink-light">
+    <section class="on-dark relative isolate flex min-h-[calc(100svh-112px)] items-end overflow-hidden bg-arcade text-ink-light">
       <img
         src="static/photo1.jpeg"
-        alt="Interiér kaviarne 8BIT Coffee so zeleným barovým pultom, svietiacim logom, študovňou a presklenou PC zónou"
+        alt="Interiér kaviarne 8BIT Coffee s RGB osvetlením, barovým pultom, svietiacim logom, študovňou a presklenou PC zónou"
         width="2688"
         height="1512"
         fetchpriority="high"
         class="absolute inset-0 -z-20 h-full w-full object-cover object-center"
       >
-      <div class="absolute inset-0 -z-10 bg-gradient-to-t from-pine via-pine/75 to-pine/25 lg:bg-gradient-to-r lg:from-pine/95 lg:via-pine/65 lg:to-pine/15" aria-hidden="true"></div>
-      <div class="absolute inset-x-0 bottom-0 -z-10 h-44 bg-gradient-to-t from-pine/90 to-transparent" aria-hidden="true"></div>
+      <div class="absolute inset-0 -z-10 bg-gradient-to-t from-arcade via-arcade/75 to-arcade/25 lg:bg-gradient-to-r lg:from-arcade/95 lg:via-arcade/65 lg:to-arcade/15" aria-hidden="true"></div>
+      <div class="absolute inset-x-0 bottom-0 -z-10 h-44 bg-gradient-to-t from-arcade/90 to-transparent" aria-hidden="true"></div>
+
+      <!-- Subtle floating RGB pixel bits -->
+      <div class="pointer-events-none absolute inset-0 -z-10 overflow-hidden" aria-hidden="true">
+        <span class="pixel-float-bit hidden h-2 w-2 bg-rgbRed sm:block" style="left: 16%; bottom: 26%; animation-delay: 0s;"></span>
+        <span class="pixel-float-bit hidden h-2.5 w-2.5 bg-rgbGreen sm:block" style="left: 38%; bottom: 24%; animation-delay: 1.8s;"></span>
+        <span class="pixel-float-bit h-2 w-2 bg-rgbBlue" style="left: 56%; bottom: 32%; animation-delay: 3.1s;"></span>
+        <span class="pixel-float-bit h-2 w-2 bg-rgbRed" style="left: 76%; bottom: 34%; animation-delay: 4.5s;"></span>
+        <span class="pixel-float-bit h-2.5 w-2.5 bg-rgbBlue" style="left: 90%; bottom: 36%; animation-delay: 2.4s;"></span>
+      </div>
 
       <div class="mx-auto w-full max-w-7xl px-5 pb-12 pt-24 sm:px-8 sm:pb-16 sm:pt-32 lg:px-10 lg:pb-20">
         <div class="hero-reveal max-w-2xl">
-          <h1 class="font-display text-[clamp(2.4rem,4.6vw,4.1rem)] font-bold leading-[1.06] tracking-[-0.03em] text-ink-light">
-            Káva, hry a priestor na prácu v Žiline.
+          <h1 class="font-display text-[clamp(3rem,6vw,5.25rem)] font-normal leading-[0.98] tracking-[0.01em] text-ink-light">
+            Káva, hry a priestor na prácu v Žiline.<span class="pixel-blink ml-2 inline-block h-[0.68em] w-[0.28em] bg-rgbGreen align-baseline" aria-hidden="true"></span>
           </h1>
           <p class="mt-6 max-w-[46ch] text-base leading-relaxed text-ink-lightMuted sm:text-lg">
             Príďte si vychutnať príjemnú kávu do prostredia, kde si zahráte svoje obľúbené hry, sústredíte sa na prácu alebo sa zapojíte do našich workshopov.
           </p>
 
-          <div class="mt-8 flex flex-wrap items-center gap-3.5">
+          <div class="mt-8 flex flex-wrap items-center gap-4">
             <button
               type="button"
               data-open-reservation
-              class="inline-flex min-h-[48px] items-center justify-center rounded-full bg-amberBrand px-7 py-3 text-sm font-semibold text-ink transition-colors hover:bg-amberBrand-hover active:scale-[0.98] sm:text-base"
+              class="pixel-btn pixel-btn-red inline-flex min-h-[48px] items-center justify-center px-7 py-3 text-xs font-normal sm:text-[0.8125rem]"
             >
               Rezervovať PC
             </button>
             <a
               href="#Ponuka"
-              class="inline-flex min-h-[48px] items-center justify-center rounded-full border border-hairline-dark bg-pine/45 px-7 py-3 text-sm font-semibold text-ink-light backdrop-blur-sm transition-colors hover:bg-pine-raised sm:text-base"
+              class="pixel-btn pixel-btn-blue-outline inline-flex min-h-[48px] items-center justify-center px-7 py-3 text-xs font-normal backdrop-blur-sm sm:text-[0.8125rem]"
             >
               Pozrieť ponuku
             </a>
           </div>
         </div>
 
-        <dl class="hero-reveal-delay mt-12 grid max-w-3xl grid-cols-2 gap-x-8 gap-y-4 border-t border-hairline-dark pt-6 sm:grid-cols-4">
+        <dl class="hero-reveal-delay mt-12 grid max-w-3xl grid-cols-2 gap-x-8 gap-y-4 border-t-2 border-hairline-dark pt-6 sm:grid-cols-4">
           <div>
-            <dt class="text-xs font-medium text-ink-lightMuted">Otvorené</dt>
-            <dd class="mt-0.5 text-sm font-semibold tabular-nums text-ink-light">Po–So 7:00–24:00</dd>
+            <dt class="flex items-center gap-1.5 text-xs font-medium text-ink-lightMuted"><span class="inline-block h-1.5 w-1.5 bg-rgbGreen" aria-hidden="true"></span>Otvorené</dt>
+            <dd class="mt-0.5 font-sans text-sm font-semibold tabular-nums text-ink-light">Po–So 7:00–24:00</dd>
           </div>
           <div>
-            <dt class="text-xs font-medium text-ink-lightMuted">Herné stanice</dt>
-            <dd class="mt-0.5 text-sm font-semibold tabular-nums text-ink-light">10 počítačov</dd>
+            <dt class="flex items-center gap-1.5 text-xs font-medium text-ink-lightMuted"><span class="inline-block h-1.5 w-1.5 bg-rgbBlue" aria-hidden="true"></span>Herné stanice</dt>
+            <dd class="mt-0.5 font-sans text-sm font-semibold tabular-nums text-ink-light">10 počítačov</dd>
           </div>
           <div>
-            <dt class="text-xs font-medium text-ink-lightMuted">Prenájom PC</dt>
-            <dd class="mt-0.5 text-sm font-semibold tabular-nums text-ink-light">4 € / hod</dd>
+            <dt class="flex items-center gap-1.5 text-xs font-medium text-ink-lightMuted"><span class="inline-block h-1.5 w-1.5 bg-rgbRed" aria-hidden="true"></span>Prenájom PC</dt>
+            <dd class="mt-0.5 font-sans text-sm font-semibold tabular-nums text-ink-light">4 € / hod</dd>
           </div>
           <div>
-            <dt class="text-xs font-medium text-ink-lightMuted">Pre študentov</dt>
-            <dd class="mt-0.5 text-sm font-semibold tabular-nums text-ink-light">−15 % s ISIC</dd>
+            <dt class="flex items-center gap-1.5 text-xs font-medium text-ink-lightMuted"><span class="inline-block h-1.5 w-1.5 bg-rgbGreen" aria-hidden="true"></span>Pre študentov</dt>
+            <dd class="mt-0.5 font-sans text-sm font-semibold tabular-nums text-ink-light">−15 % s ISIC</dd>
           </div>
         </dl>
       </div>
     </section>
 
+    <div class="pixel-divider pixel-divider-arcade-to-sand" aria-hidden="true"></div>
+
     <!-- Zones & Experience Section -->
-    <section id="Priestor" class="scroll-mt-20 border-y border-hairline bg-sand py-20 sm:py-24 lg:py-28">
+    <section id="Priestor" class="scroll-mt-20 bg-sand py-20 sm:py-24 lg:py-28">
       <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
         <div class="grid gap-12 lg:grid-cols-12 lg:gap-16">
           <div class="lg:col-span-5 lg:sticky lg:top-28 lg:self-start">
-            <h2 class="font-display text-[clamp(1.9rem,3.4vw,2.9rem)] font-bold leading-[1.1] tracking-[-0.025em] text-ink">
+            <h2 class="font-display text-[clamp(2.35rem,4.4vw,3.6rem)] font-normal leading-[1.02] tracking-[0.01em] text-ink">
               Tri zóny pod jednou strechou
             </h2>
             <p class="mt-4 max-w-[46ch] text-base leading-relaxed text-ink-muted">
               Naša kaviareň ponúka nielen výbornú kávu, ale aj príjemné prostredie, kde si môžete oddýchnuť, zahrať sa alebo sústredene pracovať.
             </p>
-            <p class="mt-8 border-t border-hairline pt-6 text-sm leading-relaxed text-ink-muted">
+            <p class="mt-8 border-t-2 border-hairline pt-6 text-sm leading-relaxed text-ink-muted">
               Všetko v jednom priestore na Vysokoškolákov v Žiline — od rannej kávy až po večerné hranie.
             </p>
           </div>
 
           <div class="lg:col-span-7">
-            <ul class="divide-y divide-hairline border-y border-hairline">
-              <li class="flex items-start gap-5 py-8">
-                <span class="mt-0.5 flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-canvas text-emeraldBrand" aria-hidden="true">
-                  <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M17 8h1a4 4 0 1 1 0 8h-1"/>
-                    <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
-                    <path d="M6 2v3M10 2v3M14 2v3"/>
+            <ul class="divide-y-2 divide-hairline border-y-2 border-ink">
+              <li class="pixel-zone-row flex items-start gap-5 py-8">
+                <span class="pixel-icon-box pixel-icon-green mt-0.5 flex h-12 w-12 shrink-0 items-center justify-center" aria-hidden="true">
+                  <!-- Pixel coffee cup matching logo.png with rising steam -->
+                  <svg class="h-7 w-7" viewBox="0 0 16 16" shape-rendering="crispEdges">
+                    <g class="pixel-steam-1">
+                      <rect x="4" y="1" width="1" height="2" fill="#16181D"/>
+                      <rect x="5" y="2" width="1" height="1" fill="#16181D"/>
+                    </g>
+                    <g class="pixel-steam-2">
+                      <rect x="7" y="1" width="1" height="2" fill="#16181D"/>
+                      <rect x="8" y="2" width="1" height="1" fill="#16181D"/>
+                    </g>
+                    <g class="pixel-steam-3">
+                      <rect x="10" y="1" width="1" height="2" fill="#16181D"/>
+                    </g>
+                    <rect x="2" y="5" width="10" height="1" fill="#16181D"/>
+                    <rect x="2" y="6" width="1" height="6" fill="#16181D"/>
+                    <rect x="11" y="6" width="1" height="6" fill="#16181D"/>
+                    <rect x="3" y="6" width="8" height="5" fill="#FBF8F3"/>
+                    <rect x="3" y="7" width="8" height="2" fill="#146B41"/>
+                    <rect x="9" y="6" width="2" height="5" fill="#D8CEBE"/>
+                    <rect x="9" y="7" width="2" height="2" fill="#0F5533"/>
+                    <rect x="12" y="6" width="2" height="1" fill="#16181D"/>
+                    <rect x="13" y="7" width="1" height="2" fill="#16181D"/>
+                    <rect x="12" y="9" width="2" height="1" fill="#16181D"/>
+                    <rect x="3" y="11" width="8" height="1" fill="#16181D"/>
+                    <rect x="1" y="13" width="12" height="1" fill="#16181D"/>
+                    <rect x="2" y="14" width="10" height="1" fill="#16181D"/>
                   </svg>
                 </span>
                 <div>
-                  <h3 class="font-display text-xl font-bold text-ink sm:text-2xl">Kaviarenská zóna</h3>
+                  <h3 class="font-display text-[1.85rem] font-normal leading-[1.08] tracking-[0.01em] text-ink sm:text-[2.1rem]">Kaviarenská zóna</h3>
                   <p class="mt-2 max-w-[52ch] text-sm leading-relaxed text-ink-muted sm:text-base">
                     Kvalitná káva, domáce zákusky, limonády a pohodlné sedenie pri drevených stoloch aj na spoločenské hry.
                   </p>
-                  <p class="mt-3 text-xs font-semibold text-emeraldBrand">
+                  <p class="mt-3 text-xs font-semibold text-rgbGreen-dark">
                     Výberová káva · Domáce zákusky · Spoločenské hry
                   </p>
                 </div>
               </li>
 
-              <li class="flex items-start gap-5 py-8">
-                <span class="mt-0.5 flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-canvas text-emeraldBrand" aria-hidden="true">
-                  <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
+              <li class="pixel-zone-row flex items-start gap-5 py-8">
+                <span class="pixel-icon-box pixel-icon-blue mt-0.5 flex h-12 w-12 shrink-0 items-center justify-center" aria-hidden="true">
+                  <!-- Pixel open book (Blue accent) -->
+                  <svg class="h-7 w-7" viewBox="0 0 16 16" shape-rendering="crispEdges">
+                    <rect x="1" y="3" width="14" height="1" fill="#16181D"/>
+                    <rect x="1" y="4" width="1" height="8" fill="#16181D"/>
+                    <rect x="14" y="4" width="1" height="8" fill="#16181D"/>
+                    <rect x="7" y="4" width="2" height="9" fill="#16181D"/>
+                    <rect x="2" y="4" width="5" height="8" fill="#FBF8F3"/>
+                    <rect x="9" y="4" width="5" height="8" fill="#ECE3D2"/>
+                    <rect x="3" y="6" width="3" height="1" fill="#1B55B8"/>
+                    <rect x="3" y="8" width="3" height="1" fill="#4E525B"/>
+                    <rect x="10" y="6" width="3" height="1" fill="#1B55B8"/>
+                    <rect x="10" y="8" width="3" height="1" fill="#4E525B"/>
+                    <rect x="10" y="10" width="2" height="1" fill="#4E525B"/>
+                    <rect x="2" y="12" width="5" height="1" fill="#16181D"/>
+                    <rect x="9" y="12" width="5" height="1" fill="#16181D"/>
+                    <rect x="6" y="13" width="4" height="1" fill="#16181D"/>
                   </svg>
                 </span>
                 <div>
-                  <h3 class="font-display text-xl font-bold text-ink sm:text-2xl">Študovňa &amp; chill zóna</h3>
+                  <h3 class="font-display text-[1.85rem] font-normal leading-[1.08] tracking-[0.01em] text-ink sm:text-[2.1rem]">Študovňa &amp; chill zóna</h3>
                   <p class="mt-2 max-w-[52ch] text-sm leading-relaxed text-ink-muted sm:text-base">
                     Oddelený kút na učenie, čítanie a nerušenú prácu s notebookom, pri ktorom oceníte aj študentské zľavy.
                   </p>
-                  <p class="mt-3 text-xs font-semibold text-emeraldBrand">
+                  <p class="mt-3 text-xs font-semibold text-rgbBlue-dark">
                     Tichý kút · Zásuvky &amp; Wi-Fi · −15 % s ISIC
                   </p>
                 </div>
               </li>
 
-              <li class="flex items-start gap-5 py-8">
-                <span class="mt-0.5 flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-canvas text-emeraldBrand" aria-hidden="true">
-                  <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
-                    <circle cx="9" cy="7" r="4"/>
-                    <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
-                    <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              <li class="pixel-zone-row flex items-start gap-5 py-8">
+                <span class="pixel-icon-box pixel-icon-red mt-0.5 flex h-12 w-12 shrink-0 items-center justify-center" aria-hidden="true">
+                  <!-- Pixel retro monitor with RGB screen & blinking cursor -->
+                  <svg class="h-7 w-7" viewBox="0 0 16 16" shape-rendering="crispEdges">
+                    <rect x="2" y="2" width="12" height="1" fill="#16181D"/>
+                    <rect x="1" y="3" width="1" height="7" fill="#16181D"/>
+                    <rect x="14" y="3" width="1" height="7" fill="#16181D"/>
+                    <rect x="2" y="10" width="12" height="1" fill="#16181D"/>
+                    <rect x="2" y="3" width="12" height="7" fill="#C41E30"/>
+                    <rect x="3" y="4" width="10" height="5" fill="#10151E"/>
+                    <rect x="4" y="5" width="3" height="1" fill="#5BA0FF"/>
+                    <rect x="4" y="7" width="5" height="1" fill="#2AD682"/>
+                    <rect class="pixel-blink" x="10" y="7" width="2" height="1" fill="#FF4D5A"/>
+                    <rect x="11" y="5" width="1" height="1" fill="#2AD682"/>
+                    <rect x="6" y="11" width="4" height="2" fill="#16181D"/>
+                    <rect x="4" y="13" width="8" height="1" fill="#16181D"/>
                   </svg>
                 </span>
                 <div>
-                  <h3 class="font-display text-xl font-bold text-ink sm:text-2xl">Workshopy &amp; príležitosti</h3>
+                  <h3 class="font-display text-[1.85rem] font-normal leading-[1.08] tracking-[0.01em] text-ink sm:text-[2.1rem]">Workshopy &amp; príležitosti</h3>
                   <p class="mt-2 max-w-[52ch] text-sm leading-relaxed text-ink-muted sm:text-base">
                     Možnosť zúčastniť sa rôznych workshopov, spoznať komunitu a získať aj novú pracovnú príležitosť.
                   </p>
-                  <p class="mt-3 text-xs font-semibold text-emeraldBrand">
+                  <p class="mt-3 text-xs font-semibold text-rgbRed-dark">
                     Komunitné akcie · Workshopy · Nové príležitosti
                   </p>
                 </div>
@@ -268,34 +346,43 @@
       </div>
     </section>
 
-    <!-- PC Zone & Info Board (Deep Pine Band) -->
-    <section id="PC-Zona" class="on-dark scroll-mt-20 bg-pine py-20 text-ink-light sm:py-24 lg:py-28">
+    <div class="pixel-divider pixel-divider-sand-to-arcade" aria-hidden="true"></div>
+
+    <!-- PC Zone & Info Board (Deep Arcade Band) -->
+    <section id="PC-Zona" class="on-dark scroll-mt-20 bg-arcade py-20 text-ink-light sm:py-24 lg:py-28">
       <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
         <div class="grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
           <div class="lg:col-span-6">
-            <h2 class="font-display text-[clamp(1.9rem,3.4vw,2.9rem)] font-bold leading-[1.1] tracking-[-0.025em] text-ink-light">
+            <h2 class="font-display text-[clamp(2.35rem,4.4vw,3.6rem)] font-normal leading-[1.02] tracking-[0.01em] text-ink-light">
               Informačná tabuľa &amp; PC zóna
             </h2>
             <p class="mt-4 max-w-[52ch] text-base leading-[1.65] tracking-[0.005em] text-ink-lightMuted">
               Nájdete u nás 10 počítačov pripravených na prenájom. Počítačovú zónu je potrebné rezervovať vopred — telefonicky alebo online cez formulár nižšie.
             </p>
 
-            <dl class="mt-8 divide-y divide-hairline-dark border-y border-hairline-dark">
+            <dl class="mt-8 divide-y-2 divide-hairline-dark border-y-2 border-hairline-dark">
               <div class="flex flex-col justify-between gap-1 py-4 sm:flex-row sm:items-center">
                 <dt class="text-sm font-medium text-ink-lightMuted">Otváracie hodiny</dt>
-                <dd class="text-base font-semibold tabular-nums text-ink-light">Po–So: 7:00 – 24:00 · Ne: Zatvorené</dd>
+                <dd class="font-sans text-base font-semibold tabular-nums text-ink-light">Po–So: 7:00 – 24:00 · Ne: Zatvorené</dd>
               </div>
               <div class="flex flex-col justify-between gap-1 py-4 sm:flex-row sm:items-center">
                 <dt class="text-sm font-medium text-ink-lightMuted">Počet počítačov</dt>
-                <dd class="text-base font-semibold tabular-nums text-ink-light">10 herných a pracovných staníc</dd>
+                <dd class="flex items-center gap-2 font-sans text-base font-semibold tabular-nums text-ink-light">
+                  <span class="inline-flex items-center gap-1" aria-hidden="true">
+                    <span class="pixel-led pixel-led-r"></span>
+                    <span class="pixel-led pixel-led-g"></span>
+                    <span class="pixel-led pixel-led-b"></span>
+                  </span>
+                  10 herných a pracovných staníc
+                </dd>
               </div>
               <div class="flex flex-col justify-between gap-1 py-4 sm:flex-row sm:items-center">
                 <dt class="text-sm font-medium text-ink-lightMuted">Cena prenájmu</dt>
-                <dd class="text-base font-semibold tabular-nums text-amberBrand">4,00 € / hod <span class="text-xs font-normal text-ink-lightMuted">(3,40 € s ISIC)</span></dd>
+                <dd class="font-sans text-base font-semibold tabular-nums text-rgbGreen">4,00 € / hod <span class="text-xs font-normal text-ink-lightMuted">(3,40 € s ISIC)</span></dd>
               </div>
               <div class="flex flex-col justify-between gap-1 py-4 sm:flex-row sm:items-center">
                 <dt class="text-sm font-medium text-ink-lightMuted">Telefonická rezervácia</dt>
-                <dd class="text-base font-semibold tabular-nums text-ink-light">+421 xxx xxx xxx <span class="text-xs font-normal text-ink-lightMuted">(ukážka)</span></dd>
+                <dd class="font-sans text-base font-semibold tabular-nums text-ink-light">+421 xxx xxx xxx <span class="text-xs font-normal text-ink-lightMuted">(ukážka)</span></dd>
               </div>
             </dl>
 
@@ -303,27 +390,31 @@
               <button
                 type="button"
                 data-open-reservation
-                class="inline-flex min-h-[48px] items-center justify-center rounded-full bg-amberBrand px-7 py-3 text-sm font-semibold text-ink transition-colors hover:bg-amberBrand-hover active:scale-[0.98] sm:text-base"
+                class="pixel-btn pixel-btn-red inline-flex min-h-[48px] items-center justify-center px-7 py-3 text-xs font-normal sm:text-[0.8125rem]"
               >
                 Rezervovať PC
               </button>
               <a
                 href="#Kontakt"
-                class="inline-flex min-h-[48px] items-center gap-2 rounded-full border border-hairline-dark px-6 py-3 text-sm font-semibold text-ink-light transition-colors hover:bg-pine-raised sm:text-base"
+                class="pixel-btn pixel-btn-blue-outline inline-flex min-h-[48px] items-center gap-2.5 px-6 py-3 text-xs font-normal sm:text-[0.8125rem]"
               >
                 Kde nás nájdete
-                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M5 12h14M13 6l6 6-6 6"/>
+                <svg class="h-4 w-4" viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true">
+                  <rect x="2" y="7" width="10" height="2"/>
+                  <rect x="9" y="4" width="2" height="2"/>
+                  <rect x="11" y="6" width="2" height="4"/>
+                  <rect x="9" y="10" width="2" height="2"/>
                 </svg>
               </a>
             </div>
           </div>
 
           <div class="lg:col-span-6">
-            <figure class="overflow-hidden rounded-2xl border border-hairline-dark">
+            <figure class="pixel-box-dark overflow-hidden bg-arcade-raised">
+              <div class="pixel-rgb-bar-thin" aria-hidden="true"></div>
               <img
                 src="static/photo1.jpeg"
-                alt="Presklená PC zóna s hernými počítačmi v 8BIT Coffee"
+                alt="Presklená PC zóna s hernými počítačmi a RGB osvetlením v 8BIT Coffee"
                 width="2688"
                 height="1512"
                 loading="lazy"
@@ -336,11 +427,13 @@
       </div>
     </section>
 
+    <div class="pixel-divider pixel-divider-arcade-to-canvas" aria-hidden="true"></div>
+
     <!-- Menu Section -->
     <section id="Ponuka" class="scroll-mt-20 bg-canvas py-20 sm:py-24 lg:py-28">
       <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
         <div>
-          <h2 class="font-display text-[clamp(1.9rem,3.4vw,2.9rem)] font-bold leading-[1.1] tracking-[-0.025em] text-ink">
+          <h2 class="font-display text-[clamp(2.35rem,4.4vw,3.6rem)] font-normal leading-[1.02] tracking-[0.01em] text-ink">
             Nápojový a snack lístok
           </h2>
           <p class="mt-3 max-w-[54ch] text-base leading-relaxed text-ink-muted">
@@ -348,80 +441,132 @@
           </p>
         </div>
 
-        <div class="mt-10 rounded-2xl border border-hairline bg-paper p-6 sm:p-10">
-          <div class="grid gap-10 lg:grid-cols-3 lg:gap-12">
-            <!-- Káva -->
-            <div>
-              <div class="flex items-baseline justify-between border-b border-hairline pb-3">
-                <h3 class="font-display text-xl font-bold text-ink">Káva</h3>
-                <span class="text-xs font-medium tabular-nums text-ink-muted">10 položiek</span>
+        <div class="pixel-box mt-10 overflow-hidden bg-paper">
+          <div class="pixel-rgb-bar" aria-hidden="true"></div>
+          <div class="p-6 sm:p-10">
+            <div class="grid gap-10 lg:grid-cols-3 lg:gap-12">
+              <!-- Káva (Green) -->
+              <div>
+                <div class="flex items-center justify-between border-b-2 border-rgbGreen-dark pb-3">
+                  <div class="flex items-center gap-2.5">
+                    <svg class="h-5 w-5 shrink-0" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+                      <g class="pixel-steam-1">
+                        <rect x="4" y="2" width="1" height="2" fill="#16181D"/>
+                      </g>
+                      <g class="pixel-steam-2">
+                        <rect x="8" y="2" width="1" height="2" fill="#16181D"/>
+                      </g>
+                      <rect x="2" y="5" width="10" height="1" fill="#16181D"/>
+                      <rect x="2" y="6" width="1" height="5" fill="#16181D"/>
+                      <rect x="11" y="6" width="1" height="5" fill="#16181D"/>
+                      <rect x="3" y="6" width="8" height="5" fill="#FBF8F3"/>
+                      <rect x="3" y="7" width="8" height="2" fill="#146B41"/>
+                      <rect x="12" y="6" width="2" height="1" fill="#16181D"/>
+                      <rect x="13" y="7" width="1" height="2" fill="#16181D"/>
+                      <rect x="12" y="9" width="2" height="1" fill="#16181D"/>
+                      <rect x="3" y="11" width="8" height="1" fill="#16181D"/>
+                      <rect x="1" y="13" width="12" height="1" fill="#16181D"/>
+                    </svg>
+                    <h3 class="font-display text-[2rem] font-normal leading-none tracking-[0.01em] text-ink">Káva</h3>
+                  </div>
+                  <span class="font-pixel text-xs tabular-nums text-rgbGreen-dark">10 položiek</span>
+                </div>
+                <ul class="mt-4 space-y-3.5 text-sm sm:text-base">
+                  <li class="flex items-baseline"><span class="font-medium text-ink">Espresso</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-sans font-bold tabular-nums text-rgbGreen-dark">2,20 €</span></li>
+                  <li class="flex items-baseline"><span class="font-medium text-ink">Dvojité Espresso</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-sans font-bold tabular-nums text-rgbGreen-dark">3,20 €</span></li>
+                  <li class="flex items-baseline"><span class="font-medium text-ink">Ristretto</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-sans font-bold tabular-nums text-rgbGreen-dark">2,20 €</span></li>
+                  <li class="flex items-baseline"><span class="font-medium text-ink">Lungo</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-sans font-bold tabular-nums text-rgbGreen-dark">2,40 €</span></li>
+                  <li class="flex items-baseline"><span class="font-medium text-ink">Macchiato</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-sans font-bold tabular-nums text-rgbGreen-dark">2,50 €</span></li>
+                  <li class="flex items-baseline"><span class="font-medium text-ink">Cappuccino</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-sans font-bold tabular-nums text-rgbGreen-dark">2,90 €</span></li>
+                  <li class="flex items-baseline"><span class="font-medium text-ink">Americano</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-sans font-bold tabular-nums text-rgbGreen-dark">2,50 €</span></li>
+                  <li class="flex items-baseline"><span class="font-medium text-ink">Latte Macchiato</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-sans font-bold tabular-nums text-rgbGreen-dark">3,20 €</span></li>
+                  <li class="flex items-baseline"><span class="font-medium text-ink">Caffè Latte</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-sans font-bold tabular-nums text-rgbGreen-dark">3,20 €</span></li>
+                  <li class="flex items-baseline"><span class="font-medium text-ink">Iced Coffee</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-sans font-bold tabular-nums text-rgbGreen-dark">3,50 €</span></li>
+                </ul>
               </div>
-              <ul class="mt-4 space-y-3.5 text-sm sm:text-base">
-                <li class="flex items-baseline"><span class="font-medium text-ink">Espresso</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-semibold tabular-nums text-emeraldBrand">2,20 €</span></li>
-                <li class="flex items-baseline"><span class="font-medium text-ink">Dvojité Espresso</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-semibold tabular-nums text-emeraldBrand">3,20 €</span></li>
-                <li class="flex items-baseline"><span class="font-medium text-ink">Ristretto</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-semibold tabular-nums text-emeraldBrand">2,20 €</span></li>
-                <li class="flex items-baseline"><span class="font-medium text-ink">Lungo</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-semibold tabular-nums text-emeraldBrand">2,40 €</span></li>
-                <li class="flex items-baseline"><span class="font-medium text-ink">Macchiato</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-semibold tabular-nums text-emeraldBrand">2,50 €</span></li>
-                <li class="flex items-baseline"><span class="font-medium text-ink">Cappuccino</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-semibold tabular-nums text-emeraldBrand">2,90 €</span></li>
-                <li class="flex items-baseline"><span class="font-medium text-ink">Americano</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-semibold tabular-nums text-emeraldBrand">2,50 €</span></li>
-                <li class="flex items-baseline"><span class="font-medium text-ink">Latte Macchiato</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-semibold tabular-nums text-emeraldBrand">3,20 €</span></li>
-                <li class="flex items-baseline"><span class="font-medium text-ink">Caffè Latte</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-semibold tabular-nums text-emeraldBrand">3,20 €</span></li>
-                <li class="flex items-baseline"><span class="font-medium text-ink">Iced Coffee</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-semibold tabular-nums text-emeraldBrand">3,50 €</span></li>
-              </ul>
+
+              <!-- Zákusky (Red) -->
+              <div>
+                <div class="flex items-center justify-between border-b-2 border-rgbRed-dark pb-3">
+                  <div class="flex items-center gap-2.5">
+                    <svg class="h-5 w-5 shrink-0" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+                      <rect x="7" y="2" width="2" height="2" fill="#FF4D5A"/>
+                      <rect x="6" y="4" width="4" height="1" fill="#16181D"/>
+                      <rect x="4" y="5" width="8" height="1" fill="#16181D"/>
+                      <rect x="2" y="6" width="12" height="1" fill="#16181D"/>
+                      <rect x="2" y="7" width="1" height="6" fill="#16181D"/>
+                      <rect x="13" y="7" width="1" height="6" fill="#16181D"/>
+                      <rect x="3" y="7" width="10" height="2" fill="#FBF8F3"/>
+                      <rect x="3" y="9" width="10" height="2" fill="#C41E30"/>
+                      <rect x="3" y="11" width="10" height="2" fill="#ECE3D2"/>
+                      <rect x="2" y="13" width="12" height="1" fill="#16181D"/>
+                    </svg>
+                    <h3 class="font-display text-[2rem] font-normal leading-none tracking-[0.01em] text-ink">Zákusky</h3>
+                  </div>
+                  <span class="font-pixel text-xs tabular-nums text-rgbRed-dark">5 položiek</span>
+                </div>
+                <ul class="mt-4 space-y-3.5 text-sm sm:text-base">
+                  <li class="flex items-baseline"><span class="font-medium text-ink">Malinový cheesecake</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-sans font-bold tabular-nums text-rgbRed-dark">3,90 €</span></li>
+                  <li class="flex items-baseline"><span class="font-medium text-ink">Jahodový cheesecake</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-sans font-bold tabular-nums text-rgbRed-dark">3,90 €</span></li>
+                  <li class="flex items-baseline"><span class="font-medium text-ink">Čokoládový cheesecake</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-sans font-bold tabular-nums text-rgbRed-dark">3,90 €</span></li>
+                  <li class="flex items-baseline"><span class="font-medium text-ink">Marlenka</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-sans font-bold tabular-nums text-rgbRed-dark">3,50 €</span></li>
+                  <li class="flex items-baseline"><span class="font-medium text-ink">Tiramisu</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-sans font-bold tabular-nums text-rgbRed-dark">3,80 €</span></li>
+                </ul>
+              </div>
+
+              <!-- Nápoje (Blue) -->
+              <div>
+                <div class="flex items-center justify-between border-b-2 border-rgbBlue-dark pb-3">
+                  <div class="flex items-center gap-2.5">
+                    <svg class="h-5 w-5 shrink-0" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+                      <rect x="9" y="1" width="1" height="3" fill="#16181D"/>
+                      <rect x="10" y="1" width="2" height="1" fill="#16181D"/>
+                      <rect x="4" y="4" width="8" height="1" fill="#16181D"/>
+                      <rect x="4" y="5" width="1" height="8" fill="#16181D"/>
+                      <rect x="11" y="5" width="1" height="8" fill="#16181D"/>
+                      <rect x="5" y="5" width="6" height="2" fill="#FBF8F3"/>
+                      <rect x="5" y="7" width="6" height="6" fill="#1B55B8"/>
+                      <rect x="6" y="8" width="2" height="2" fill="#5BA0FF"/>
+                      <rect x="4" y="13" width="8" height="1" fill="#16181D"/>
+                    </svg>
+                    <h3 class="font-display text-[2rem] font-normal leading-none tracking-[0.01em] text-ink">Nápoje</h3>
+                  </div>
+                  <span class="font-pixel text-xs tabular-nums text-rgbBlue-dark">7 položiek</span>
+                </div>
+                <ul class="mt-4 space-y-3.5 text-sm sm:text-base">
+                  <li class="flex items-baseline"><span class="font-medium text-ink">Horúca čokoláda</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-sans font-bold tabular-nums text-rgbBlue-dark">3,40 €</span></li>
+                  <li class="flex items-baseline"><span class="font-medium text-ink">Čierny čaj</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-sans font-bold tabular-nums text-rgbBlue-dark">2,40 €</span></li>
+                  <li class="flex items-baseline"><span class="font-medium text-ink">Zelený čaj</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-sans font-bold tabular-nums text-rgbBlue-dark">2,40 €</span></li>
+                  <li class="flex items-baseline"><span class="font-medium text-ink">Ovocný čaj</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-sans font-bold tabular-nums text-rgbBlue-dark">2,40 €</span></li>
+                  <li class="flex items-baseline"><span class="font-medium text-ink">Matcha čaj</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-sans font-bold tabular-nums text-rgbBlue-dark">3,60 €</span></li>
+                  <li class="flex items-baseline"><span class="font-medium text-ink">Domáca limonáda</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-sans font-bold tabular-nums text-rgbBlue-dark">3,20 €</span></li>
+                  <li class="flex items-baseline"><span class="font-medium text-ink">Coca-Cola</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-sans font-bold tabular-nums text-rgbBlue-dark">2,60 €</span></li>
+                </ul>
+              </div>
             </div>
 
-            <!-- Zákusky -->
-            <div>
-              <div class="flex items-baseline justify-between border-b border-hairline pb-3">
-                <h3 class="font-display text-xl font-bold text-ink">Zákusky</h3>
-                <span class="text-xs font-medium tabular-nums text-ink-muted">5 položiek</span>
-              </div>
-              <ul class="mt-4 space-y-3.5 text-sm sm:text-base">
-                <li class="flex items-baseline"><span class="font-medium text-ink">Malinový cheesecake</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-semibold tabular-nums text-emeraldBrand">3,90 €</span></li>
-                <li class="flex items-baseline"><span class="font-medium text-ink">Jahodový cheesecake</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-semibold tabular-nums text-emeraldBrand">3,90 €</span></li>
-                <li class="flex items-baseline"><span class="font-medium text-ink">Čokoládový cheesecake</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-semibold tabular-nums text-emeraldBrand">3,90 €</span></li>
-                <li class="flex items-baseline"><span class="font-medium text-ink">Marlenka</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-semibold tabular-nums text-emeraldBrand">3,50 €</span></li>
-                <li class="flex items-baseline"><span class="font-medium text-ink">Tiramisu</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-semibold tabular-nums text-emeraldBrand">3,80 €</span></li>
-              </ul>
+            <div class="mt-8 flex flex-col gap-1 border-t-2 border-hairline pt-5 text-xs text-ink-muted sm:flex-row sm:items-center sm:justify-between">
+              <p>Uvedené ceny sú štandardné — s ISIC alebo študentským preukazom platí zľava 15 %.</p>
+              <p>Ceny sú orientačné v rámci školského projektu.</p>
             </div>
-
-            <!-- Nápoje -->
-            <div>
-              <div class="flex items-baseline justify-between border-b border-hairline pb-3">
-                <h3 class="font-display text-xl font-bold text-ink">Nápoje</h3>
-                <span class="text-xs font-medium tabular-nums text-ink-muted">7 položiek</span>
-              </div>
-              <ul class="mt-4 space-y-3.5 text-sm sm:text-base">
-                <li class="flex items-baseline"><span class="font-medium text-ink">Horúca čokoláda</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-semibold tabular-nums text-emeraldBrand">3,40 €</span></li>
-                <li class="flex items-baseline"><span class="font-medium text-ink">Čierny čaj</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-semibold tabular-nums text-emeraldBrand">2,40 €</span></li>
-                <li class="flex items-baseline"><span class="font-medium text-ink">Zelený čaj</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-semibold tabular-nums text-emeraldBrand">2,40 €</span></li>
-                <li class="flex items-baseline"><span class="font-medium text-ink">Ovocný čaj</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-semibold tabular-nums text-emeraldBrand">2,40 €</span></li>
-                <li class="flex items-baseline"><span class="font-medium text-ink">Matcha čaj</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-semibold tabular-nums text-emeraldBrand">3,60 €</span></li>
-                <li class="flex items-baseline"><span class="font-medium text-ink">Domáca limonáda</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-semibold tabular-nums text-emeraldBrand">3,20 €</span></li>
-                <li class="flex items-baseline"><span class="font-medium text-ink">Coca-Cola</span><span class="menu-leader" aria-hidden="true"></span><span class="shrink-0 font-semibold tabular-nums text-emeraldBrand">2,60 €</span></li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="mt-8 flex flex-col gap-1 border-t border-hairline pt-5 text-xs text-ink-muted sm:flex-row sm:items-center sm:justify-between">
-            <p>Uvedené ceny sú štandardné — s ISIC alebo študentským preukazom platí zľava 15 %.</p>
-            <p>Ceny sú orientačné v rámci školského projektu.</p>
           </div>
         </div>
       </div>
     </section>
   </main>
 
+  <div class="pixel-divider pixel-divider-canvas-to-arcade" aria-hidden="true"></div>
+
   <!-- Footer & Contact -->
-  <footer id="Kontakt" class="on-dark scroll-mt-20 border-t border-hairline-dark bg-pine text-ink-light">
+  <footer id="Kontakt" class="on-dark scroll-mt-20 bg-arcade text-ink-light">
     <div class="mx-auto max-w-7xl px-5 py-16 sm:px-8 lg:px-10 lg:py-20">
       <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-12">
         <div class="lg:col-span-4">
           <div class="flex items-center gap-3">
-            <img src="static/logo.png" alt="Logo 8BIT Coffee" width="36" height="36" loading="lazy" class="pixel-art h-9 w-9 shrink-0">
-            <span class="font-display text-2xl font-medium tracking-[-0.03em] text-ink-light">
-              <span class="font-pixel text-[2rem] font-normal leading-none tracking-[0.02em]">8BIT</span>
-              <span class="text-amberBrand">Coffee</span>
+            <img src="static/logo.png" alt="Logo 8BIT Coffee" width="40" height="40" loading="lazy" class="pixel-art h-10 w-10 shrink-0">
+            <span class="flex items-baseline gap-1.5 font-display text-[2.2rem] font-normal leading-none tracking-[0.03em]">
+              <span><span class="text-rgbRed">8B</span><span class="text-rgbGreen">I</span><span class="text-rgbBlue">T</span></span>
+              <span class="text-ink-light">Coffee</span>
             </span>
           </div>
           <p class="mt-4 max-w-[34ch] text-sm leading-relaxed text-ink-lightMuted">
@@ -430,7 +575,7 @@
         </div>
 
         <div class="lg:col-span-3">
-          <h3 class="font-display text-sm font-semibold text-ink-light">Adresa</h3>
+          <h3 class="font-display text-2xl font-normal tracking-[0.02em] text-ink-light">Adresa</h3>
           <address class="mt-3 space-y-1 text-sm not-italic leading-relaxed text-ink-lightMuted">
             <p class="font-medium text-ink-light">8BIT COFFEE s.r.o.</p>
             <p>Vysokoškolákov 8556/33B</p>
@@ -439,10 +584,10 @@
         </div>
 
         <div class="lg:col-span-3">
-          <h3 class="font-display text-sm font-semibold text-ink-light">Kontakt</h3>
+          <h3 class="font-display text-2xl font-normal tracking-[0.02em] text-ink-light">Kontakt</h3>
           <div class="mt-3 space-y-1.5 text-sm leading-relaxed text-ink-lightMuted">
             <p>
-              <a href="mailto:8bitcoffee@outlook.com" class="rounded-md underline decoration-hairline-dark transition-colors hover:text-amberBrand">
+              <a href="mailto:8bitcoffee@outlook.com" class="underline decoration-hairline-dark transition-colors hover:text-rgbBlue">
                 8bitcoffee@outlook.com
               </a>
             </p>
@@ -451,7 +596,7 @@
         </div>
 
         <div class="lg:col-span-2">
-          <h3 class="font-display text-sm font-semibold text-ink-light">Otváracie hodiny</h3>
+          <h3 class="font-display text-2xl font-normal tracking-[0.02em] text-ink-light">Otváracie hodiny</h3>
           <dl class="mt-3 space-y-1.5 text-sm tabular-nums text-ink-lightMuted">
             <div>
               <dt class="inline">Po–So:</dt>
@@ -465,19 +610,27 @@
         </div>
       </div>
 
-      <div class="mt-14 flex flex-col gap-2 border-t border-hairline-dark pt-6 text-xs text-ink-lightMuted sm:flex-row sm:items-center sm:justify-between">
-        <p>© 2026 8BIT COFFEE s.r.o.</p>
-        <p class="font-medium text-amberBrand">Školský projekt — fiktívna prezentácia, neslúži na reálne objednávky ani rezervácie.</p>
+      <div class="mt-14 flex flex-col gap-2 border-t-2 border-hairline-dark pt-6 text-xs text-ink-lightMuted sm:flex-row sm:items-center sm:justify-between">
+        <p class="flex items-center gap-2">
+          <span class="inline-flex items-center gap-1" aria-hidden="true">
+            <span class="pixel-led pixel-led-r"></span>
+            <span class="pixel-led pixel-led-g"></span>
+            <span class="pixel-led pixel-led-b"></span>
+          </span>
+          © 2026 8BIT COFFEE s.r.o.
+        </p>
+        <p class="font-medium text-ink-lightMuted"><span class="font-semibold text-rgbRed">Školský projekt</span> — fiktívna prezentácia, neslúži na reálne objednávky ani rezervácie.</p>
       </div>
     </div>
   </footer>
 
   <!-- PC Reservation Modal Dialog -->
   <dialog id="reservation-dialog" aria-labelledby="reservation-title">
+    <div class="pixel-rgb-bar" aria-hidden="true"></div>
     <div class="p-6 sm:p-8">
       <div class="flex items-start justify-between gap-4">
         <div>
-          <h2 id="reservation-title" class="font-display text-2xl font-bold tracking-[-0.02em] text-ink">
+          <h2 id="reservation-title" class="font-display text-4xl font-normal leading-none tracking-[0.01em] text-ink">
             Rezervácia PC
           </h2>
           <p class="mt-1 text-sm text-ink-muted">
@@ -488,10 +641,18 @@
           type="button"
           id="close-reservation"
           aria-label="Zavrieť rezervačný formulár"
-          class="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-hairline text-ink-muted transition-colors hover:bg-sand hover:text-ink"
+          class="inline-flex h-10 w-10 shrink-0 items-center justify-center border-2 border-ink bg-canvas text-ink shadow-[2px_2px_0_#16181d] transition-colors hover:bg-sand"
         >
-          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
-            <path d="M6 6l12 12M18 6L6 18"/>
+          <svg class="h-4 w-4" viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true">
+            <rect x="3" y="3" width="2" height="2"/>
+            <rect x="5" y="5" width="2" height="2"/>
+            <rect x="7" y="7" width="2" height="2"/>
+            <rect x="9" y="9" width="2" height="2"/>
+            <rect x="11" y="11" width="2" height="2"/>
+            <rect x="11" y="3" width="2" height="2"/>
+            <rect x="9" y="5" width="2" height="2"/>
+            <rect x="5" y="9" width="2" height="2"/>
+            <rect x="3" y="11" width="2" height="2"/>
           </svg>
         </button>
       </div>
@@ -499,7 +660,7 @@
       <!-- Reservation Form -->
       <form id="reservation-form" class="mt-6 space-y-4" novalidate>
         <div>
-          <label for="res-name" class="block text-sm font-medium text-ink">Meno a priezvisko</label>
+          <label for="res-name" class="block text-sm font-semibold text-ink">Meno a priezvisko</label>
           <input
             id="res-name"
             name="name"
@@ -507,51 +668,51 @@
             required
             autocomplete="name"
             placeholder="Napr. Ján Kováč"
-            class="mt-1.5 w-full rounded-xl border border-hairline bg-canvas px-4 py-2.5 text-base text-ink placeholder:text-ink-muted focus:border-emeraldBrand focus:outline-none focus:ring-2 focus:ring-emeraldBrand/25 sm:text-sm"
+            class="pixel-input mt-1.5 w-full px-4 py-2.5 text-base text-ink placeholder:text-ink-muted sm:text-sm"
           >
         </div>
 
         <div>
-          <label for="res-contact" class="block text-sm font-medium text-ink">E-mail alebo telefón</label>
+          <label for="res-contact" class="block text-sm font-semibold text-ink">E-mail alebo telefón</label>
           <input
             id="res-contact"
             name="contact"
             type="text"
             required
             placeholder="jan@priklad.sk alebo +421 900 123 456"
-            class="mt-1.5 w-full rounded-xl border border-hairline bg-canvas px-4 py-2.5 text-base text-ink placeholder:text-ink-muted focus:border-emeraldBrand focus:outline-none focus:ring-2 focus:ring-emeraldBrand/25 sm:text-sm"
+            class="pixel-input mt-1.5 w-full px-4 py-2.5 text-base text-ink placeholder:text-ink-muted sm:text-sm"
           >
         </div>
 
         <div class="grid gap-4 sm:grid-cols-2">
           <div>
-            <label for="res-date" class="block text-sm font-medium text-ink">Dátum</label>
+            <label for="res-date" class="block text-sm font-semibold text-ink">Dátum</label>
             <input
               id="res-date"
               name="date"
               type="date"
               required
-              class="mt-1.5 w-full rounded-xl border border-hairline bg-canvas px-4 py-2.5 text-base tabular-nums text-ink focus:border-emeraldBrand focus:outline-none focus:ring-2 focus:ring-emeraldBrand/25 sm:text-sm"
+              class="pixel-input mt-1.5 w-full px-4 py-2.5 text-base tabular-nums text-ink sm:text-sm"
             >
           </div>
           <div>
-            <label for="res-time" class="block text-sm font-medium text-ink">Čas príchodu</label>
+            <label for="res-time" class="block text-sm font-semibold text-ink">Čas príchodu</label>
             <select
               id="res-time"
               name="time"
               required
-              class="mt-1.5 w-full rounded-xl border border-hairline bg-canvas px-4 py-2.5 text-base tabular-nums text-ink focus:border-emeraldBrand focus:outline-none focus:ring-2 focus:ring-emeraldBrand/25 sm:text-sm"
+              class="pixel-input mt-1.5 w-full px-4 py-2.5 text-base tabular-nums text-ink sm:text-sm"
             ></select>
           </div>
         </div>
 
         <div class="grid gap-4 sm:grid-cols-2">
           <div>
-            <label for="res-pcs" class="block text-sm font-medium text-ink">Počet PC (max. 10)</label>
+            <label for="res-pcs" class="block text-sm font-semibold text-ink">Počet PC (max. 10)</label>
             <select
               id="res-pcs"
               name="pcs"
-              class="mt-1.5 w-full rounded-xl border border-hairline bg-canvas px-4 py-2.5 text-base tabular-nums text-ink focus:border-emeraldBrand focus:outline-none focus:ring-2 focus:ring-emeraldBrand/25 sm:text-sm"
+              class="pixel-input mt-1.5 w-full px-4 py-2.5 text-base tabular-nums text-ink sm:text-sm"
             >
               <option value="1">1 PC</option>
               <option value="2">2 PC</option>
@@ -566,11 +727,11 @@
             </select>
           </div>
           <div>
-            <label for="res-hours" class="block text-sm font-medium text-ink">Dĺžka prenájmu</label>
+            <label for="res-hours" class="block text-sm font-semibold text-ink">Dĺžka prenájmu</label>
             <select
               id="res-hours"
               name="hours"
-              class="mt-1.5 w-full rounded-xl border border-hairline bg-canvas px-4 py-2.5 text-base tabular-nums text-ink focus:border-emeraldBrand focus:outline-none focus:ring-2 focus:ring-emeraldBrand/25 sm:text-sm"
+              class="pixel-input mt-1.5 w-full px-4 py-2.5 text-base tabular-nums text-ink sm:text-sm"
             >
               <option value="1">1 hodina</option>
               <option value="2" selected>2 hodiny</option>
@@ -582,28 +743,28 @@
           </div>
         </div>
 
-        <label for="res-student" class="flex cursor-pointer items-center gap-3 rounded-xl border border-hairline bg-canvas px-4 py-3 text-sm text-ink transition-colors hover:bg-sand/60">
+        <label for="res-student" class="flex cursor-pointer items-center gap-3 border-2 border-ink/40 bg-canvas px-4 py-3 text-sm text-ink transition-colors hover:bg-sand/60">
           <input
             id="res-student"
             name="student"
             type="checkbox"
-            class="h-4 w-4 rounded border-hairline accent-emeraldBrand"
+            class="h-4 w-4 accent-rgbGreen-dark"
           >
-          <span>Mám ISIC / študentský preukaz <strong class="font-semibold text-emeraldBrand">(−15 %)</strong></span>
+          <span>Mám ISIC / študentský preukaz <strong class="font-semibold text-rgbGreen-dark">(−15 %)</strong></span>
         </label>
 
         <!-- Inline validation error -->
-        <p id="res-error" role="alert" class="hidden rounded-xl border border-red-300 bg-red-50 px-4 py-2.5 text-sm font-medium text-red-900"></p>
+        <p id="res-error" role="alert" class="hidden border-2 border-rgbRed-dark bg-red-50 px-4 py-2.5 text-sm font-medium text-red-900"></p>
 
         <!-- Price Summary -->
-        <div class="flex items-center justify-between rounded-xl border border-hairline bg-sand/70 px-4 py-3">
-          <span id="res-breakdown" class="text-sm text-ink-muted tabular-nums">1 PC × 2 hod × 4,00 €</span>
-          <span id="res-total" class="font-display text-lg font-bold tabular-nums text-ink">8,00 €</span>
+        <div class="flex items-center justify-between border-2 border-ink bg-sand px-4 py-3">
+          <span id="res-breakdown" class="text-sm tabular-nums text-ink-muted">1 PC × 2 hod × 4,00 €</span>
+          <span id="res-total" class="font-sans text-xl font-bold tabular-nums text-ink">8,00 €</span>
         </div>
 
         <button
           type="submit"
-          class="inline-flex min-h-[48px] w-full items-center justify-center rounded-full bg-emeraldBrand px-6 py-3 text-sm font-semibold text-paper transition-colors hover:bg-emeraldBrand-hover sm:text-base"
+          class="pixel-btn pixel-btn-green inline-flex min-h-[48px] w-full items-center justify-center px-6 py-3 text-xs font-normal sm:text-[0.8125rem]"
         >
           Potvrdiť náhľad rezervácie
         </button>
@@ -615,12 +776,17 @@
 
       <!-- Confirmation View -->
       <div id="reservation-success" class="mt-6 hidden space-y-5">
-        <div class="rounded-xl border border-emeraldBrand/30 bg-sand/70 p-5">
-          <div class="flex items-center gap-3 text-emeraldBrand">
-            <svg class="h-6 w-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M20 6 9 17l-5-5"/>
+        <div class="border-2 border-rgbGreen-dark bg-sand p-5 shadow-[3px_3px_0_#146b41]">
+          <div class="flex items-center gap-3 text-rgbGreen-dark">
+            <svg class="h-6 w-6 shrink-0" viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true">
+              <rect x="2" y="8" width="2" height="2"/>
+              <rect x="4" y="10" width="2" height="2"/>
+              <rect x="6" y="8" width="2" height="2"/>
+              <rect x="8" y="6" width="2" height="2"/>
+              <rect x="10" y="4" width="2" height="2"/>
+              <rect x="12" y="2" width="2" height="2"/>
             </svg>
-            <h3 class="font-display text-lg font-bold text-ink">Náhľad rezervácie pripravený</h3>
+            <h3 class="font-display text-2xl font-normal leading-none text-ink">Náhľad rezervácie pripravený</h3>
           </div>
           <dl id="res-summary" class="mt-4 space-y-2 text-sm text-ink-muted"></dl>
         </div>
@@ -633,14 +799,14 @@
           <button
             type="button"
             id="res-new"
-            class="inline-flex min-h-[44px] flex-1 items-center justify-center rounded-full border border-hairline bg-canvas px-5 py-2.5 text-sm font-semibold text-ink transition-colors hover:bg-sand"
+            class="pixel-btn pixel-btn-light-outline inline-flex min-h-[44px] flex-1 items-center justify-center px-5 py-2.5 text-xs font-normal"
           >
             Upraviť rezerváciu
           </button>
           <button
             type="button"
             id="res-done"
-            class="inline-flex min-h-[44px] flex-1 items-center justify-center rounded-full bg-emeraldBrand px-5 py-2.5 text-sm font-semibold text-paper transition-colors hover:bg-emeraldBrand-hover"
+            class="pixel-btn pixel-btn-green inline-flex min-h-[44px] flex-1 items-center justify-center px-5 py-2.5 text-xs font-normal"
           >
             Hotovo
           </button>

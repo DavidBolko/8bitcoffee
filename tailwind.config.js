@@ -6,34 +6,40 @@ module.exports = {
         canvas: "#F5EFE4",
         sand: "#ECE3D2",
         paper: "#FBF8F3",
-        pine: {
-          DEFAULT: "#0F2920",
-          raised: "#163A2E",
+        arcade: {
+          DEFAULT: "#10151E",
+          raised: "#192230",
         },
-        emeraldBrand: {
-          DEFAULT: "#1A5F43",
-          hover: "#144A34",
+        rgbRed: {
+          DEFAULT: "#FF4D5A",
+          dark: "#C41E30",
+          hover: "#A91727",
         },
-        amberBrand: {
-          DEFAULT: "#C98A3A",
-          hover: "#B5782C",
-          text: "#8C5A18",
+        rgbGreen: {
+          DEFAULT: "#2AD682",
+          dark: "#146B41",
+          hover: "#0F5533",
+        },
+        rgbBlue: {
+          DEFAULT: "#5BA0FF",
+          dark: "#1B55B8",
+          hover: "#144396",
         },
         ink: {
-          DEFAULT: "#1A1714",
-          muted: "#52493F",
+          DEFAULT: "#16181D",
+          muted: "#4E525B",
           light: "#F5EFE4",
-          lightMuted: "#C7D6CE",
+          lightMuted: "#C9D1DC",
         },
         hairline: {
           DEFAULT: "#D8CEBE",
-          dark: "rgba(245, 239, 228, 0.16)",
+          dark: "rgba(245, 239, 228, 0.2)",
         },
       },
       fontFamily: {
-        display: ['"Space Grotesk"', "system-ui", "sans-serif"],
+        display: ['"Jersey 15"', "system-ui", "sans-serif"],
         sans: ['"Plus Jakarta Sans"', "system-ui", "sans-serif"],
-        pixel: ['"VT323"', "monospace"],
+        pixel: ['"Silkscreen"', "monospace"],
       },
     },
   },
