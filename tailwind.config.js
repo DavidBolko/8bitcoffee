@@ -33,6 +33,7 @@ module.exports = {
       fontFamily: {
         display: ['"Space Grotesk"', "system-ui", "sans-serif"],
         sans: ['"Plus Jakarta Sans"', "system-ui", "sans-serif"],
+        pixel: ['"VT323"', "monospace"],
       },
     },
   },

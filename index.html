@@ -9,7 +9,7 @@
   <link rel="icon" type="image/png" href="static/logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=VT323&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -46,6 +46,7 @@
           fontFamily: {
             display: ['"Space Grotesk"', "system-ui", "sans-serif"],
             sans: ['"Plus Jakarta Sans"', "system-ui", "sans-serif"],
+            pixel: ['"VT323"', "monospace"],
           },
         },
       },
@@ -70,8 +71,9 @@
     <div class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 sm:px-8 lg:px-10">
       <a href="#" class="flex items-center gap-3 rounded-lg py-1 pr-2 transition-opacity hover:opacity-85">
         <img src="static/logo.png" alt="Logo 8BIT Coffee" width="36" height="36" class="pixel-art h-9 w-9 shrink-0">
-        <span class="font-display text-2xl font-bold tracking-[-0.03em] text-ink">
-          8BIT <span class="font-medium text-emeraldBrand">Coffee</span>
+        <span class="font-display text-2xl font-medium tracking-[-0.03em] text-ink">
+          <span class="font-pixel text-[2rem] font-normal leading-none tracking-[0.02em]">8BIT</span>
+          <span class="text-emeraldBrand">Coffee</span>
         </span>
       </a>
 
@@ -417,8 +419,9 @@
         <div class="lg:col-span-4">
           <div class="flex items-center gap-3">
             <img src="static/logo.png" alt="Logo 8BIT Coffee" width="36" height="36" loading="lazy" class="pixel-art h-9 w-9 shrink-0">
-            <span class="font-display text-2xl font-bold tracking-[-0.03em] text-ink-light">
-              8BIT <span class="font-medium text-amberBrand">Coffee</span>
+            <span class="font-display text-2xl font-medium tracking-[-0.03em] text-ink-light">
+              <span class="font-pixel text-[2rem] font-normal leading-none tracking-[0.02em]">8BIT</span>
+              <span class="text-amberBrand">Coffee</span>
             </span>
           </div>
           <p class="mt-4 max-w-[34ch] text-sm leading-relaxed text-ink-lightMuted">
