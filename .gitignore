@@ -1,0 +1,27 @@
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+
+# Environment & dependencies (if ever added)
+.env
+.env.*
+node_modules/
+
+# Local AI agent tooling & caches
+.agents/
+.impeccable/
+skills-lock.json
